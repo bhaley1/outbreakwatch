@@ -49,6 +49,14 @@
       "source": "PAHO"
     },
     {
+      "title": "Epidemiological Alert - Emergence of multiple carbapenemase-producing Enterobacterales in Latin America and the Caribbean - 30 November 2026",
+      "link": "https://www.paho.org/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin",
+      "pubDate": "",
+      "description": "",
+      "category": "human",
+      "source": "PAHO"
+    },
+    {
       "title": "Epidemiological Alert - Mpox in the Americas Region - 24 November 2026",
       "link": "https://www.paho.org/en/documents/epidemiological-alert-mpox-americas-region-24-november-2026",
       "pubDate": "",
@@ -167,17 +175,9 @@
       "description": "",
       "category": "human",
       "source": "PAHO"
-    },
-    {
-      "title": "Epidemiological Update Pertussis (Whooping Cough) in the Americas Region - 25 March 2026",
-      "link": "https://www.paho.org/en/documents/epidemiological-update-pertussis-whooping-cough-americas-region-25-march-2026",
-      "pubDate": "",
-      "description": "",
-      "category": "human",
-      "source": "PAHO"
     }
   ],
-  "updated": "2026-12-01T10:31:26.821523Z",
+  "updated": "2026-12-02T10:32:17.478687Z",
   "count": 22,
   "sources": [
     "CDC EID: 0",
