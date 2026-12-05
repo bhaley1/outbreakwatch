@@ -49,6 +49,14 @@
       "source": "PAHO"
     },
     {
+      "title": "Epidemiological Update Arenavirus Hemorrhagic Fevers in the Americas Region - 4 December 2026",
+      "link": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026",
+      "pubDate": "",
+      "description": "",
+      "category": "human",
+      "source": "PAHO"
+    },
+    {
       "title": "Epidemiological Alert - Emergence of multiple carbapenemase-producing Enterobacterales in Latin America and the Caribbean - 30 November 2026",
       "link": "https://www.paho.org/en/documents/epidemiological-alert-emergence-multiple-carbapenemase-producing-enterobacterales-latin",
       "pubDate": "",
@@ -167,17 +175,9 @@
       "description": "",
       "category": "human",
       "source": "PAHO"
-    },
-    {
-      "title": "Epidemiological Update Mpox in the Americas Region - 23 April 2026",
-      "link": "https://www.paho.org/en/documents/epidemiological-update-mpox-americas-region-23-april-2026",
-      "pubDate": "",
-      "description": "",
-      "category": "human",
-      "source": "PAHO"
     }
   ],
-  "updated": "2026-12-04T18:51:42.711481Z",
+  "updated": "2026-12-05T02:21:05.070035Z",
   "count": 22,
   "sources": [
     "CDC EID: 0",
