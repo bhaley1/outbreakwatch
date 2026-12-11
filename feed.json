@@ -49,6 +49,14 @@
       "source": "PAHO"
     },
     {
+      "title": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
+      "link": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026",
+      "pubDate": "",
+      "description": "",
+      "category": "human",
+      "source": "PAHO"
+    },
+    {
       "title": "Epidemiological Update Arenavirus Hemorrhagic Fevers in the Americas Region - 4 December 2026",
       "link": "https://www.paho.org/en/documents/epidemiological-update-arenavirus-hemorrhagic-fevers-americas-region-4-december-2026",
       "pubDate": "",
@@ -167,17 +175,9 @@
       "description": "",
       "category": "human",
       "source": "PAHO"
-    },
-    {
-      "title": "Epidemiological Alert: Seasonal Influenza and Other Respiratory Viruses —Start of the Southern Hemisphere Season— 27 April 2026",
-      "link": "https://www.paho.org/en/documents/epidemiological-alert-seasonal-influenza-and-other-respiratory-viruses-start-southern",
-      "pubDate": "",
-      "description": "",
-      "category": "human",
-      "source": "PAHO"
     }
   ],
-  "updated": "2026-12-11T01:19:44.635323Z",
+  "updated": "2026-12-11T17:53:34.749785Z",
   "count": 22,
   "sources": [
     "CDC EID: 0",
