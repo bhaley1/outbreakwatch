@@ -49,6 +49,14 @@
       "source": "PAHO"
     },
     {
+      "title": "Epidemiological Alert: Hantavirus in the Americas Region - 11 December 2026",
+      "link": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026",
+      "pubDate": "",
+      "description": "",
+      "category": "human",
+      "source": "PAHO"
+    },
+    {
       "title": "Epidemiological Alert: Yellow Fever in the Americas Region - 10 December 2026",
       "link": "https://www.paho.org/en/documents/epidemiological-alert-yellow-fever-americas-region-10-december-2026",
       "pubDate": "",
@@ -177,13 +185,13 @@
       "source": "PAHO"
     }
   ],
-  "updated": "2026-12-11T17:53:34.749785Z",
-  "count": 22,
+  "updated": "2026-12-12T09:17:15.501489Z",
+  "count": 23,
   "sources": [
     "CDC EID: 0",
     "WHO DON: 0",
     "ECDC: 5",
-    "PAHO: 17"
+    "PAHO: 18"
   ],
   "errors": []
 }
