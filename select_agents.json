@@ -23,11 +23,11 @@
       "title": "Epidemiological Alert - Ebola Disease due to Bundibugyo virus in the Democratic Republic of the Cong"
     }
   ],
-  "updated": "2026-12-20T00:36:53.422589Z",
+  "updated": "2026-12-20T07:48:01.664891Z",
   "total_detections": 1,
   "active_count": 1,
   "metadata": {
-    "scan_date": "2026-12-20T00:36:53.422594",
+    "scan_date": "2026-12-20T07:48:01.664899",
     "scan_period_days": 30,
     "agents_monitored": {
       "bsl3": 30,
